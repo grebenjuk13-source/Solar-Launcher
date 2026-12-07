@@ -29,7 +29,7 @@ export interface Accent extends AccentVars {
 
 function hexToRgb(hex: string) {
   const m = /^#?([0-9a-f]{6})$/i.exec(hex.trim())
-  const n = m ? parseInt(m[1], 16) : 0x5ec64d
+  const n = m ? parseInt(m[1], 16) : 0xe0a12b
   return { r: (n >> 16) & 255, g: (n >> 8) & 255, b: n & 255 }
 }
 

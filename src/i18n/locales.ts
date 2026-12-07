@@ -68,8 +68,8 @@ export const LOCALES: readonly LocaleInfo[] = [
   { code: 'sk', native: 'Slovenčina', english: 'Slovak', intl: 'sk-SK', flag: 'sk', rtl: false },
 ]
 
-export const SOURCE_LOCALE: Locale = 'ru'
-export const FALLBACK_LOCALE: Locale = 'en'
+export const SOURCE_LOCALE: Locale = 'uk'
+export const FALLBACK_LOCALE: Locale = 'uk'
 
 const CODES = new Set<string>(LOCALES.map((l) => l.code))
 

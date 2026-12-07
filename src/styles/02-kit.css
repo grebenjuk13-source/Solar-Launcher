@@ -3,20 +3,20 @@
   --m-bg:#161718; --m-surface:#1E1F20; --m-surface-2:#26272A; --m-raised:#2A2B2E; --m-inset:#131314;
   --m-border:rgba(255,255,255,.07); --m-border-strong:rgba(255,255,255,.14);
   --m-fg:#EDEFEE; --m-fg-muted:rgba(237,239,238,.80); --m-fg-subtle:rgba(237,239,238,.66); --m-fg-faint:rgba(237,239,238,.52);
-  --m-accent:#5EC64D; --m-accent-hover:#70D55F; --m-accent-fg:#FFFFFF;
-  --m-grad:linear-gradient(45deg,#11998E 0%,#5EC64D 100%);
-  --m-accent-rgb:94,198,77;
+  --m-accent:#E0A12B; --m-accent-hover:#F2B94B; --m-accent-fg:#17120A;
+  --m-grad:linear-gradient(45deg,#B86B19 0%,#E0A12B 55%,#FFD36B 100%);
+  --m-accent-rgb:224,161,43;
   --m-accent-soft:rgba(var(--m-accent-rgb),.13); --m-accent-glow:0 6px 16px rgba(var(--m-accent-rgb),.20);
   --m-danger:#FF6B5E; --m-danger-soft:rgba(255,107,94,.13);
   --m-warning:#F5AA38; --m-warning-soft:rgba(245,170,56,.14);
   --m-info:#6AA9E9; --m-info-soft:rgba(106,169,233,.14);
   --m-tick-read:#4C9FFE;
-  --m-success:#5EC64D; --m-success-soft:rgba(94,198,77,.13);
+  --m-success:#E0A12B; --m-success-soft:rgba(224,161,43,.13);
   /* Рубин — три грани огранки: блик, тело, тень. */
   --m-ruby-hi:hsl(347 84% 69%); --m-ruby:hsl(347 76% 50%); --m-ruby-lo:hsl(347 80% 33%);
   --m-gold:#FFC933; --m-gold-ink:#3A2400; --m-diamond:#4FB8FF; --m-diamond-rgb:79,184,255;
   --m-snow:#F4F9FF; --m-snow-2:#CFE2FF; --m-night:#0A1230; --m-locked:#3A3348; --m-shade:rgba(0,0,0,.4);
-  --m-rarity-common:hsl(200 6% 62%); --m-rarity-uncommon:hsl(110 52% 52%);
+  --m-rarity-common:hsl(200 6% 62%); --m-rarity-uncommon:hsl(38 78% 56%);
   --m-rarity-rare:hsl(212 78% 60%); --m-rarity-epic:hsl(280 62% 63%);
   --m-rarity-legendary:hsl(42 88% 58%);
   --m-r-mini:8px; --m-r-ctl:12px; --m-r-md:16px; --m-r-card:14px; --m-r-pill:999px;

@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Millida Launcher",
+  "productName": "Solar Launcher",
   "version": "2.19.0",
-  "identifier": "net.millida.launcher",
+  "identifier": "ua.solar.launcher",
   "build": {
     "beforeDevCommand": "bun run dev",
     "devUrl": "http://localhost:5173",
@@ -14,7 +14,7 @@
     "withGlobalTauri": false,
     "windows": [
       {
-        "title": "Millida Launcher",
+        "title": "Solar Launcher",
         "width": 1200,
         "height": 760,
         "minWidth": 980,
@@ -185,12 +185,12 @@
       "rpm",
       "appimage"
     ],
-    "publisher": "Millida",
-    "homepage": "https://millida.net/launcher",
-    "copyright": "© 2026 Millida (Roman Babaskin)",
+    "publisher": "Solar Launcher",
+    "homepage": "https://github.com/grebenjuk13-source/Solar-Launcher",
+    "copyright": "© 2026 Solar Launcher",
     "category": "Game",
-    "shortDescription": "Лаунчер Minecraft",
-    "longDescription": "Лаунчер Minecraft от Millida: версии от Mojang, загрузчики Fabric, Quilt, Forge и NeoForge, моды и модпаки с Modrinth и CurseForge.",
+    "shortDescription": "Український лаунчер Minecraft",
+    "longDescription": "Solar Launcher — український лаунчер Minecraft із підтримкою версій гри, Forge, Fabric, Quilt, NeoForge, модів і модпаків.",
     "icon": [
       "icons/icon.icns",
       "icons/icon.ico",
@@ -228,7 +228,10 @@
         "installerIcon": "icons/icon.ico",
         "installMode": "currentUser",
         "installerHooks": "installer-hooks.nsh",
-        "languages": ["Russian", "English"]
+        "languages": [
+          "Russian",
+          "English"
+        ]
       }
     },
     "createUpdaterArtifacts": false
@@ -237,7 +240,7 @@
     "deep-link": {
       "desktop": {
         "schemes": [
-          "millida"
+          "solar"
         ]
       }
     },
